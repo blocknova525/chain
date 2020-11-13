@@ -9,5 +9,6 @@
     "https://mainnet.infura.io/v3/${INFURA_API_KEY}",
     "https://api.mycryptoapi.com/eth"
   ],
-  "faucets": []
+  "faucets": [],
+  "infoURL": "https://ethereum.org"
 }
